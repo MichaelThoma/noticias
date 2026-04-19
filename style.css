@@ -1,0 +1,46 @@
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Diseño de tarjeta con borde amarillo y fondo oscuro */
+.news-card {
+    background-color: #1e1e1e;
+    border: 2px solid #ffc107;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+/* Animación Hover */
+.news-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(255, 193, 7, 0.4);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid #ffc107;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ffc107;
+}
+
+.card-text {
+    color: #cccccc;
+    font-size: 0.9rem;
+}
+
+.source-badge {
+    background-color: #333;
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 5px;
+}
